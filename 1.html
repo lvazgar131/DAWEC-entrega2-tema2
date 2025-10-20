@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios Math Random</title>
+</head>
+<body>
+    <h1>Ejercicios con Math.random() en JavaScript</h1>
+    <h2>Ejercicios básicos</h2>
+    <p>1. Número aleatorio entre 0 y 10 (sin incluir el 10).</p>
+    <p id="ejercicio1"></p>
+    <script>
+        let numero_sin10 = Math.floor(Math.random() * 10);
+        document.getElementById("ejercicio1").innerHTML = numero_sin10;
+    </script>
+    <p>2. Número aleatorio entre 1 y 10 (ambos inclusive)</p>
+    <p id="ejercicio2"></p>
+    <script>
+        let numero_inclusivo = Math.floor(Math.random() * 10 + 1);
+        document.getElementById("ejercicio2").innerHTML = numero_inclusivo;        
+    </script>
+    <p>3. Número aleatorio entre un mínimo y un máximo (ambos inclusive)</p>
+    <p id="ejercicio3"></p>
+    <script>
+        let numero_ambos_inclusive = Math.floor(Math.random() * (20 - 10 + 1) + 10);
+        document.getElementById("ejercicio3").innerHTML = numero_ambos_inclusive;
+    </script>
+    <h2>Ejercicios avanzados</h2>
+    <p>4. Simular el lanzamiento de un dado</p>
+    <p id="ejercicio4"></p>
+    <script>
+        let num_dado = Math.floor(Math.random() * (6 - 1 + 1) + 1);
+        document.getElementById("ejercicio4").innerHTML = "Has tirado el dado, te ha salido el: " + num_dado;
+    </script>
+
+
+    <p>5. Obtener una letra aleatoria de una cadena</p>
+    <p id="ejercicio5"></p>
+    <script>
+        let cadena = "Me gustan las manzanas";
+        let cadena_sin = cadena.replaceAll(" ","");
+        let letra_aleatorio = Math.floor(Math.random() * cadena_sin.length);
+        document.getElementById("ejercicio5").innerHTML = "Letra aleatoria: " + cadena_sin[letra_aleatorio];
+    </script>
+</body>
+</html>
